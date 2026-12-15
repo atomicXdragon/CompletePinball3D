@@ -1,4 +1,4 @@
-<img width="652" height="318" alt="image" src="https://github.com/user-attachments/assets/3ae840d6-5da2-4d96-8663-07bf4bc64675" /># CompletePinball3D Doccumentation
+# CompletePinball3D Doccumentation
 
 ## Player Objective
 
