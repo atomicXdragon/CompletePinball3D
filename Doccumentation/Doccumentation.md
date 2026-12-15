@@ -34,7 +34,7 @@ The flippers at the bottom are constructed from two distinct parts. The flipper 
 
 <img width="437" height="454" alt="image" src="https://github.com/user-attachments/assets/60ec3c3a-a52f-4242-a77c-9156a4ea4733" />
 
-While allowing for the flippers to bend, the scripting declared various functions like "hitStrength" for example to allow for dynamic alternations to how powerfully they hit against the pinball. There are also various input values established to interact with the "inputSystems" component.
+While allowing for the flippers to bend, the scripting declares various functions like "hitStrength" for example, which allow for dynamic alternations to how powerfully they hit against the pinball. There are also various input values established to interact with the "inputSystems" component. The scripting for the flippers, as well as the input manager is stored in an empty object separately to provide clarity.
 
 <img width="603" height="338" alt="image" src="https://github.com/user-attachments/assets/1e27ff1a-81ab-44e6-a393-b3bf24ab79cf" />
 <img width="446" height="331" alt="image" src="https://github.com/user-attachments/assets/ca3f08e7-1874-4b6a-9eae-050c233e628b" />
@@ -52,6 +52,7 @@ Every single created object in the stage has been given a material, either sourc
 For the stage itself, the geometry has basic box colliders and a low-detail material with contrasting colours to keep it distinct from the interactable elements. The walls exist to contain the ball as well as guide it to the bottom of the stage, to the player's detriment. Behind the walls of the stage is a background, which is composed identically to the invisible glass in front, except with a visible mesh.
 
 <img width="362" height="424" alt="image" src="https://github.com/user-attachments/assets/1e3ac43a-acc8-4e57-8dae-c71ebb99687b" />
+
 
 ## How could this component be used
 
@@ -99,8 +100,26 @@ The spring's model was constructed from a cylinder and thus it has the collider 
 
 # Component 3 - Points and UI
 
-This component
+## What is this Components purpose
+
+This component displays the player's current "points" value in the form of UI elements placed on the top left of the screen. This gives the player a fairly clear goal (gaining points), as well as providing some textual information to contrast against the complex physics interactions. 
+
+## How it works
+
+
+
+## How could this component be used
+
+## How could this be improved
 
 # Component 4 - Bumper
 
+## What is this Components purpose
+
 Based on my scripting from the previous component, 
+
+## How it works
+
+## How could this component be used
+
+## How could this be improved
