@@ -59,6 +59,7 @@ While it's basic form exists to contain a pinball which is launched by different
 
 ## How could this be improved
 
+The alignment of the invisible respawners, as well as the glass keeping the ball in the stage could be aligned better as I have had moments where the pinball has clipped past the stage and somehow made it past the respawners. Additionally, there is no life mechanic related to the respawning, meaning that the game can be played indefinitely for now. But the addition of a life mechanic would add more agency and risk to the game. There could also be an applied material to the glass to make it partially visible, rather than completely invisible to convey the appearance of glass to the player.
 
 # Component 2 - Spring
 
@@ -68,7 +69,10 @@ This component exists to launch the pinball on the off-chance it gets either lau
 
 ## How it works
 
-The spring is composed out of an object called "SpringLanucher"
+The spring is composed out of an object called "SpringLanucher" which contains a script which launches any object tagged as "Ball" that enters it's box collider upon hitting the spacebar. There are various debug comments which exist to check the current state of the ball to ensure no issues.
+
+<img width="401" height="463" alt="image" src="https://github.com/user-attachments/assets/5b4b4105-018d-42b0-873d-66320978260e" />
+
 
 The variable used to launch the ball from the spring is configurable, allowing 
 
