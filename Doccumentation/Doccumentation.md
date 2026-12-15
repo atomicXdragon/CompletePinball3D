@@ -134,7 +134,8 @@ Having visual effects upon the value being updated, like a sparkle could make th
 
 ## What is this Components purpose
 
-Based on my scripting from the previous component, 
+The Bumpers apply 
+Additionally, based on my scripting from the previous component the bumpers increase the 
 
 ## How it works
 
