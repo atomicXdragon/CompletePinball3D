@@ -9,7 +9,9 @@ The object of the game is to obtain as many points as possible by colliding the 
 ## Controls
 Operate flippers:
 Left Flipper - A or Left Arrow
+
 Right Flipper - D or Right Arrow
+
 
 Launch Ball via Spring - Spacebar (requires ball to be in spring area)
 
