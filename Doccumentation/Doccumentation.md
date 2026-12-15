@@ -20,7 +20,7 @@ Launch Ball via Spring - Spacebar (requires ball to be in spring area)
 
 ## What is this Components purpose
 
-This component exists to establish the pinball, stage which contains it, and interactable flippers which launch the ball. It makes significant usage of both scripting and input systems to launch the ball across the 3D space. Various assets are deeply configurable to allow for dynamic alterations, since this component is intended to function more as a baseline for future components to "latch onto" for functionality.
+This component exists to establish the pinball, stage which contains it, and interactable flippers which launch the ball. It makes significant usage of both scripting and input systems to launch the ball across the 3D space. Various assets are deeply configurable to allow for dynamic alterations, since this component is intended to function more as a baseline for future components to "latch onto" for functionality. Thus, the way it works is far more complex and detailed than any future components.
 
 ## How it works
 
@@ -55,6 +55,8 @@ For the stage itself, the geometry has basic box colliders and a low-detail mate
 
 ## How could this component be used
 
+While it's basic form exists to contain a pinball which  
+
 ## How could this be improved
 
 
@@ -62,7 +64,13 @@ For the stage itself, the geometry has basic box colliders and a low-detail mate
 
 ## What is this Components purpose
 
+This component exists to launch the pinball on the off-chance it gets either launched to the right side of the stage, or falls between flippers and spawns above the spring.
+
 ## How it works
+
+The spring is composed out of an object called "SpringLanucher"
+
+The variable used to launch the ball from the spring is configurable, allowing 
 
 ## How could this component be used
 
