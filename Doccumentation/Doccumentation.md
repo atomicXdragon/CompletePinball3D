@@ -16,7 +16,13 @@ Launch Ball via Spring - Spacebar (requires ball to be in spring area)
 
 # Components
 
-## Component 1 - Stage
+# Component 1 - Stage
+
+## What is this Components purpose
+
+This component exists to establish the pinball, stage which contains it, and interactable flippers which launch the ball. It makes significant usage of both scripting and input systems to launch the ball across the 3D space. Various assets are deeply configurable to allow for dynamic alterations, since this component is intended to function more as a baseline for future components to "latch onto" for functionality.
+
+## How it works
 
 The stage component is composed of The two flippers, basic stage layout, environment outside of the stage and the pinball itself. There are also invisible boxes which respawn the ball into the right side of the stage when it falls past the flippers, so the eventually implemented spring can launch it.
 
@@ -47,15 +53,27 @@ For the stage itself, the geometry has basic box colliders and a low-detail mate
 
 <img width="362" height="424" alt="image" src="https://github.com/user-attachments/assets/1e3ac43a-acc8-4e57-8dae-c71ebb99687b" />
 
+## How could this component be used
 
-## Component 2 - Spring
+## How could this be improved
+
+
+# Component 2 - Spring
+
+## What is this Components purpose
+
+## How it works
+
+## How could this component be used
+
+## How could this be improved
 
 The spring
 
-## Component 3 - Points and UI
+# Component 3 - Points and UI
 
 This component
 
-## Component 4 - Bumper
+# Component 4 - Bumper
 
 Based on my scripting from the previous component, 
