@@ -23,3 +23,15 @@ The paddles at the bottom are constructed from two distinct parts. The paddle it
 While allowing for the flippers to bend, the scripting declared various functions like "hitStrength" for example to allow for dynamic alternations to how powerfully they hit against the pinball. There are also various input values established to interact with the "inputSystems" component.
 
 <img width="603" height="338" alt="image" src="https://github.com/user-attachments/assets/1e27ff1a-81ab-44e6-a393-b3bf24ab79cf" />
+
+## Component 2 - Spring
+
+The spring
+
+## Component 3 - Points and UI
+
+This component
+
+## Component 4 - Bumper
+
+Based on my scripting from the previous component, 
