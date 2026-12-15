@@ -14,4 +14,7 @@ The stage component is composed of The two flippers, basic stage layout, environ
 
 <img width="831" height="506" alt="image" src="https://github.com/user-attachments/assets/e8558656-6e64-404a-98de-1d669de578a3" />
 
-The paddles 
+The paddles at the bottom are constructed from two distinct parts. The paddle itself which uses Hinge Joints combined with scripting to bend from player inputs, and the mesh-less cube child object can only collide with the pinball to actually launch it.
+
+<img width="358" height="331" alt="image" src="https://github.com/user-attachments/assets/0fb3d4bc-70c1-4039-967c-1893d80978e8" />
+
