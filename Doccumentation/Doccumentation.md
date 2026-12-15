@@ -106,11 +106,29 @@ This component displays the player's current "points" value in the form of UI el
 
 ## How it works
 
+I first created a canvas to contain the UI elements I planned on making. I set the UI scale mode to also scale with screen size, allowing compatibility with any resolution.
 
+<img width="727" height="727" alt="image" src="https://github.com/user-attachments/assets/e3b3f807-5f2f-4930-b3cc-55231a31f8b1" />
+
+Within the UI gameobject, I created a Panel gameobject and anchored it to the top-left of the display. I also scaled it to ensure it did not cover too much of the screen.
+
+<img width="284" height="409" alt="image" src="https://github.com/user-attachments/assets/3bd84bf5-32a9-4a98-bc41-ba73a6ab0b2c" />
+
+Thirdly, within that panel I placed a TextMeshPro UI object named "TextScore" which I then update via scripting with the current value for the player's score. The text itself was aligned to the centre of the panel parent, and a gradient was applied to make it pop.
+
+<img width="354" height="89" alt="image" src="https://github.com/user-attachments/assets/464e8183-4ac5-4f15-8be4-55f897d05373" />
+
+Lastly, an empty gameobject was created named "ScoreManager" which contained a script by the same name. This script is how I updated the value in TextScore to display the total gained points. I also added a place to add text, in case I felt like adding text on-top of the points value (for example, having it say "Score: 9999").
+
+<img width="967" height="446" alt="image" src="https://github.com/user-attachments/assets/978bcc66-4f6c-4ab7-8203-74dccbc37b8a" />
 
 ## How could this component be used
 
+The scripting and objects are used to display a constantly updating value for points. This can also be repurposed for numerous reasons, such as displaying enemy health, gained currency, positional coordinates or dialogue.
+
 ## How could this be improved
+
+Having visual effects upon the value being updated, like a sparkle could make the UI elements pop more. Furthermore, making the values "tick-up" like a slot machine would make the score seem more reactive and grounded while also providing a source of intrinsic motivation (having the ticker react wildly by gaining high points in a short amount of time).
 
 # Component 4 - Bumper
 
