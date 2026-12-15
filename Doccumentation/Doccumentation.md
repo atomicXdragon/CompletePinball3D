@@ -1,4 +1,4 @@
-# CompletePinball3D Doccumentation
+<img width="652" height="318" alt="image" src="https://github.com/user-attachments/assets/3ae840d6-5da2-4d96-8663-07bf4bc64675" /># CompletePinball3D Doccumentation
 
 ## Player Objective
 
@@ -27,7 +27,10 @@ While allowing for the flippers to bend, the scripting declared various function
 
 I also added a sound variable in the off chance I decided to implement sound design later down the line.
 
-Infront of the stage, as well as surrounding it, there are a series of invisible boxes which exist to contain the ball within the stage.
+Infront of the stage, as well as surrounding it, there are a series of invisible boxes which exist to contain the ball within the stage. I gave them basic Box colliders and made them incredibly thick to ensure the ball is contained. additionally, the boxes which respawn the player if the ball falls between the flippers have also been placed across multiple points outside of the stage as fail safes to ensure that the player is not softlocked and needs to reset.
+
+<img width="652" height="318" alt="image" src="https://github.com/user-attachments/assets/63819944-371a-4d86-98f5-4687f6977495" />
+
 
 ## Component 2 - Spring
 
