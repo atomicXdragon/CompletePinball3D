@@ -65,7 +65,7 @@ The alignment of the invisible respawners, as well as the glass keeping the ball
 
 ## What is this Components purpose
 
-This component exists to launch the pinball on the off-chance it gets either launched to the right side of the stage, or falls between flippers and spawns above the spring.
+This component exists to launch the pinball on the off-chance it gets either launched to the right side of the stage, or falls between flippers and spawns above the spring. The spring is placed onto the right side of the "Stage" component, and only interacts with the pinball itself through the tagging system.
 
 ## How it works
 
@@ -74,6 +74,7 @@ The spring is composed out of an object called "SpringLanucher" which contains a
 <img width="401" height="463" alt="image" src="https://github.com/user-attachments/assets/5b4b4105-018d-42b0-873d-66320978260e" />
 
 
+There is a variable called "LaunchForce" which controls the power used to launch the ball upward
 The variable used to launch the ball from the spring is configurable, allowing 
 
 ## How could this component be used
