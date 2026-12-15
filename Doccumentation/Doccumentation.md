@@ -55,7 +55,7 @@ For the stage itself, the geometry has basic box colliders and a low-detail mate
 
 ## How could this component be used
 
-While it's basic form exists to contain a pinball which  
+While it's basic form exists to contain a pinball which is launched by different components, each part could be repurposed to produce a different effect. For example, the hinge-joint component within the flippers could be recycled to create a looping obstacle in a platformer, which the player has to navigate past between cycles. Or it could be used to launch the player to reach different areas in a stage. The invisible boxes used for respawning the balls could also be adapted to function as teleporters for the player for fast-travel/shortcuts.
 
 ## How could this be improved
 
