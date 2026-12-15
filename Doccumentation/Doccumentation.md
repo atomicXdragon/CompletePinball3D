@@ -149,9 +149,16 @@ It also contains an empty called "Model" which has two child cylinder objects wh
 
 <img width="126" height="76" alt="image" src="https://github.com/user-attachments/assets/64952d93-0d0b-4cc1-9f71-cd7234a9b9e9" />
 
-Focusing on the script that is used within the parent, 
+Focusing on the script that is used within the parent, this is where the bumper gains its launching properties, as well as it affecting the score directly. Both values referenced in this script are established as public to allow for them to be altered dynamically. Both "bounceForce" (variable used to multiply the force of the launched pinball) and "scoreValue" (the internal value for each bumper which is added upon colliding with the bumper).
 
+<img width="694" height="544" alt="image" src="https://github.com/user-attachments/assets/2612256d-8a6e-4b55-b12f-7af0fdcc693e" />
+
+The "scoreValue" present in each bumper is dynamic, and thus the various placed bumpers have different point values depending on the risk of having the ball in the corresponding location (bumpers high above are only worth 100 points, while those on either side of the flippers are worth 500 due to their proximity to the bottom of the stage).
 
 ## How could this component be used
 
+This component is used to launch the ball and increase the total points. However, it could also be used to alter other variables upon contact, such as lowering HP (deducting from the Health value on contact while pushing the player back), launching players/enemies into traps or trapping them in areas.
+
 ## How could this be improved
+
+The model for the bumper is fairly basic and stands out among the flippers and ball as lower quality. The launching of the ball from the bumpers also occasionally causes the ball to clip through geometry. This may be due to not using Time.Deltatime in previous movement calculations and results in various issues. Finally, 
