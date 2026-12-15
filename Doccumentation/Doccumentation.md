@@ -137,6 +137,8 @@ Having visual effects upon the value being updated, like a sparkle could make th
 The Bumpers apply a force on the pinball similarly to how the spring does. This launches the ball away from the bumper, requiring the player to react to its new trajectory in real time. Additionally, based on my scripting from the previous component the bumpers increase the score visible in the UI.
 
 ## How it works
+> [!NOTE]
+> From the offset, this component has compile errors when not combined with the other components. This is due to it referencing the ScoreManager script inside
 
 The bumper is composed from multiple objects. The parents is an empty which exists to contain the bumper's script, as well as the bumper's collider.
 
@@ -147,7 +149,7 @@ It also contains an empty called "Model" which has two child cylinder objects wh
 <img width="126" height="76" alt="image" src="https://github.com/user-attachments/assets/64952d93-0d0b-4cc1-9f71-cd7234a9b9e9" />
 
 
-From the offset, this component has compile errors when not combined with the other components. This is due to it referencing the ScoreManager script inside
+
 
 ## How could this component be used
 
