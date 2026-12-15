@@ -7,11 +7,10 @@
 The object of the game is to obtain as many points as possible by colliding the pinball with bumpers across the stage. This is done by launching the pinball using either the flippers or spring. Different bumpers are worth differing amounts of points, with more inconvenient to reach bumpers rewarding more points to compensate.
 
 ## Controls
-Operate flippers:
+
 Left Flipper - A or Left Arrow
 
 Right Flipper - D or Right Arrow
-
 
 Launch Ball via Spring - Spacebar (requires ball to be in spring area)
 
