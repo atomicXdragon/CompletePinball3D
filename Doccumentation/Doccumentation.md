@@ -69,19 +69,33 @@ This component exists to launch the pinball on the off-chance it gets either lau
 
 ## How it works
 
-The spring is composed out of an object called "SpringLanucher" which contains a script which launches any object tagged as "Ball" that enters it's box collider upon hitting the spacebar. There are various debug comments which exist to check the current state of the ball to ensure no issues.
+The spring is composed out of an empty gameobject called "SpringLanucher" which contains a script that only launches an object that's tagged as "Ball" when enters it's box collider and spacebar is pressed. There are various debug comments which exist to check the current state of the ball to ensure no issues.
 
 <img width="401" height="463" alt="image" src="https://github.com/user-attachments/assets/5b4b4105-018d-42b0-873d-66320978260e" />
 
+There is a variable called "LaunchForce" which controls the power used to launch the ball upward. This variable is used in the calculation for how intense the upward transformation on the Pinball is, with the force of the Impulse being multiplied by LaunchForce.
 
-There is a variable called "LaunchForce" which controls the power used to launch the ball upward
-The variable used to launch the ball from the spring is configurable, allowing 
+<img width="554" height="58" alt="image" src="https://github.com/user-attachments/assets/fa33f170-9552-4311-a0f1-a3d7365f6297" />
+
+The LaunchForce variable used in launching the pinball from the spring is also set to be public to make it configurable, allowing for the user to increase or decrease the force used in the transformation.
+
+Within the "SpringLauncher" gameobject, there is another object named "SpringModel" which contains the actual model for the spring, composed from a cylinder with slightly altered geometry and a red, reflective texture.
+
+<img width="125" height="173" alt="image" src="https://github.com/user-attachments/assets/6b41412f-2ee7-42f0-87a8-d0abe6d0cb7b" />
+
+Back to the "SpringLauncher" object, it has an additional box collider which has been displaced to be both above and slightly clipping into the top of the "SpringModel" object. This is used for detection of the pinballs collider, and is set to "Is Trigger".
+
+<img width="372" height="317" alt="image" src="https://github.com/user-attachments/assets/aea8d47e-27a7-41ce-b4ac-c5995df716e2" />
+
+<img width="252" height="73" alt="image" src="https://github.com/user-attachments/assets/c43fad33-b333-43dd-af7d-089d7b776641" />
 
 ## How could this component be used
 
+In context, the spring is used to launch the pinball back into the middle of the stage. This could also be reused for launching projectiles or other items across a 3D environment. The gameobject tag detection allows for the target to be curated by the developer, meaning this could even be used for something like launching particles for exciting visual effects, while not affecting the player directly.
+
 ## How could this be improved
 
-The spring
+The spring's model was constructed from a cylinder and thus it has the collider of a capsule. This shape however allows for the pinball to roll in the corners, wedging itself between the glass, the spring and the walls. While this doesn't stop the pinball from being launched, it increases the likely hood of clipping issues and could be replaced with a basic box collider to fit perfectly in the box-like shape to the right of the stage.
 
 # Component 3 - Points and UI
 
