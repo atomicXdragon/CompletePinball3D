@@ -14,7 +14,7 @@ The stage component is composed of The two flippers, basic stage layout, environ
 
 <img width="831" height="506" alt="image" src="https://github.com/user-attachments/assets/e8558656-6e64-404a-98de-1d669de578a3" />
 
-The paddles at the bottom are constructed from two distinct parts. The paddle itself which uses Hinge Joints combined with scripting to bend from player inputs, and the mesh-less cube child object can only collide with the pinball to actually launch it.
+The paddles at the bottom are constructed from two distinct parts. The paddle itself which uses Hinge Joints combined with scripting to bend from player inputs, and the mesh-less cube child object can only collide with the pinball to actually launch it. Since this cube is a child object, it follows the movement of the parent even if it has no collision with it directly due to layering.
 
 <img width="358" height="331" alt="image" src="https://github.com/user-attachments/assets/0fb3d4bc-70c1-4039-967c-1893d80978e8" />
 
@@ -23,6 +23,11 @@ The paddles at the bottom are constructed from two distinct parts. The paddle it
 While allowing for the flippers to bend, the scripting declared various functions like "hitStrength" for example to allow for dynamic alternations to how powerfully they hit against the pinball. There are also various input values established to interact with the "inputSystems" component.
 
 <img width="603" height="338" alt="image" src="https://github.com/user-attachments/assets/1e27ff1a-81ab-44e6-a393-b3bf24ab79cf" />
+<img width="446" height="331" alt="image" src="https://github.com/user-attachments/assets/ca3f08e7-1874-4b6a-9eae-050c233e628b" />
+
+I also added a sound variable in the off chance I decided to implement sound design later down the line.
+
+Infront of the stage, as well as surrounding it, there are a series of invisible boxes which exist to contain the ball within the stage.
 
 ## Component 2 - Spring
 
