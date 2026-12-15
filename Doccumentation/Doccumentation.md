@@ -1,10 +1,17 @@
 # CompletePinball3D Doccumentation
 
+# Instructions
+
 ## Player Objective
 
+The object of the game is to obtain as many points as possible by colliding the pinball with bumpers across the stage. This is done by launching the pinball using either the flippers or spring. Different bumpers are worth differing amounts of points, with more inconvenient to reach bumpers rewarding more points to compensate.
 
 ## Controls
-Operate Paddles
+Operate flippers:
+Left Flipper - A or Left Arrow
+Right Flipper - D or Right Arrow
+
+Launch Ball via Spring - Spacebar (requires ball to be in spring area)
 
 # Components
 
@@ -14,7 +21,7 @@ The stage component is composed of The two flippers, basic stage layout, environ
 
 <img width="831" height="506" alt="image" src="https://github.com/user-attachments/assets/e8558656-6e64-404a-98de-1d669de578a3" />
 
-The paddles at the bottom are constructed from two distinct parts. The paddle itself which uses Hinge Joints combined with scripting to bend from player inputs, and the mesh-less cube child object can only collide with the pinball to actually launch it. Since this cube is a child object, it follows the movement of the parent even if it has no collision with it directly due to layering.
+The flippers at the bottom are constructed from two distinct parts. The flipper itself which uses Hinge Joints combined with scripting to bend from player inputs, and the mesh-less cube child object can only collide with the pinball to actually launch it. Since this cube is a child object, it follows the movement of the parent even if it has no collision with it directly due to layering.
 
 <img width="358" height="331" alt="image" src="https://github.com/user-attachments/assets/0fb3d4bc-70c1-4039-967c-1893d80978e8" />
 
