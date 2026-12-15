@@ -39,6 +39,14 @@ Infront of the stage, as well as surrounding it, there are a series of invisible
 
 <img width="652" height="318" alt="image" src="https://github.com/user-attachments/assets/63819944-371a-4d86-98f5-4687f6977495" />
 
+Every single created object in the stage has been given a material, either sourced from OpenGameArt.org or created procedurally using Unity's built in material creator. Certain interactable objects have been given significantly higher reflection and shine to bring attention to them, like the Pinballs, Flippers and even the bumpers from Component 4.
+
+<img width="317" height="488" alt="image" src="https://github.com/user-attachments/assets/d984c956-d6e2-401a-a829-a13e0d9b2627" />
+
+For the stage itself, the geometry has basic box colliders and a low-detail material with contrasting colours to keep it distinct from the interactable elements. The walls exist to contain the ball as well as guide it to the bottom of the stage, to the player's detriment. Behind the walls of the stage is a background, which is composed identically to the invisible glass in front, except with a visible mesh.
+
+<img width="362" height="424" alt="image" src="https://github.com/user-attachments/assets/1e3ac43a-acc8-4e57-8dae-c71ebb99687b" />
+
 
 ## Component 2 - Spring
 
